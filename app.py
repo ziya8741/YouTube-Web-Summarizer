@@ -16,7 +16,7 @@ st.subheader('Summarize URL')
 
 ## Get the Groq API Key and url(YT or website)to be summarized
 with st.sidebar:
-    groq_api_key=st.text_input("Groq API Key",type="password", value=st.secrets["HF_TOKEN"])
+    groq_api_key=st.text_input("Groq API Key",type="password", value=st.secrets["GROQ_API_KEY"])
 
 generic_url=st.text_input("URL",label_visibility="collapsed")
 
